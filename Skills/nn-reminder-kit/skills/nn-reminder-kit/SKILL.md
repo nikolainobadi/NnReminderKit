@@ -1,5 +1,5 @@
 ---
-name: NnReminderKit
+name: nn-reminder-kit
 description: NnReminderKit Swift API reference for local notification scheduling and management on Apple platforms. USE WHEN scheduling reminders, creating notifications, managing countdown/weekday/location/future-date reminders, requesting notification permissions in SwiftUI, using NnReminderKit, NnReminderManager, handling notification permission alerts in UI tests, NnReminderUITestHelpers.
 user-invocable: true
 ---

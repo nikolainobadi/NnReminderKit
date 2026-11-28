@@ -1,6 +1,6 @@
 {
   "version": "1.5.2",
-  "name": "NnReminderKit",
+  "name": "nn-reminder-kit",
   "description": "NnReminderKit Swift API reference for local notification scheduling and management on Apple platforms.",
   "author": {
     "name": "nikolainobadi"
