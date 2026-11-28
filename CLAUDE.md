@@ -6,13 +6,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 - Swift package for local notification scheduling on iOS 17+ / macOS 14+; no external dependencies
 - API reference and usage patterns: `Skills/nn-reminder-kit/` in this repo (see below)
-- Testing conventions (makeSUT, behavior-driven Swift Testing): use the `NnTesting:swift-unit-tests` skill
+- Testing conventions (makeSUT, behavior-driven Swift Testing): use the `nn-testing:swift-unit-tests` skill
 - Location reminders are iOS-only — wrap in `#if os(iOS)`
 
 ## The skill lives here
 
 `Skills/nn-reminder-kit/` is the published API reference for this package. It is served to Claude Code
-through the `nn-swift-skills` marketplace as a `git-subdir` source pointing at that path, so the
+through the `nn-skills-marketplace` marketplace as a `git-subdir` source pointing at that path, so the
 copy in this repo *is* the copy consumers get. It used to live in a separate repo, where it drifted
 out of date for months at a time; co-locating it is what ended that.
 
